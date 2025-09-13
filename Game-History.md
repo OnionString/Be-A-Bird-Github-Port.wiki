@@ -1,0 +1,1 @@
+Hey guys! did you know that this game started out as a game that was meant to be a boss fight? Well probably not. V0.2 beta is when I realized,projectiles were hard to code due to my lack of Scratch knowledge. I was only JUST making the sprites and now we have the reflex test you all know and love! More info on that soon.
